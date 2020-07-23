@@ -18,3 +18,5 @@ Right now, I am working on the General Roman Calendar, English. After the progra
 
 Make plugins for various platforms that might want this information (e.g. Wordpress).
 
+Use Kivy to make a GUI.
+
