@@ -14,9 +14,8 @@ The cutoff date for feasts is October 9, 1954.
 
 Right now, I am working on the General Roman Calendar, English. After the program is working as far as compiling an accurate calendar is concerned, the calendar will be translated into Latin.
 
+The program will only work in the command line right now. The only reason for a GUI would be for a full-featured calendar app, which is a much bigger project than I plan this to be.
+
 ### Long-term Goals
 
 Make plugins for various platforms that might want this information (e.g. Wordpress).
-
-Use Kivy to make a GUI.
-
