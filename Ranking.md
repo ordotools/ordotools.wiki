@@ -40,10 +40,12 @@ This numbering system is essential to the proper working of the ranking system.
 8. s (v)
 9. feria
 
-## 1 - 2 - Solemnity
+## 1 - Solemnity
 
 1. day of rest with precept
 2. not day of rest
+
+## 2 - Solemnity
 
 1. 1st order
 2. 2nd order
@@ -80,7 +82,7 @@ Just put 0 for now.
 
 ### Common rankings:
 
-- Feria     (9, 2, 6, 13, 3, 0,),
-- Confessor (4, 2, 6,  8, 3, 0,),
-- Martyr    (5, 2, 6,  7, 3, 0,)
+- Feria     `(9, 2, 6, 13, 3, 0,)`,
+- Confessor `(4, 2, 6,  8, 3, 0,)`,
+- Martyr    `(5, 2, 6,  7, 3, 0,)`
 
