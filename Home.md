@@ -1,6 +1,6 @@
 # Calendar of the Feasts of the Roman Catholic Church
 
-1. [Ranking](/Ranking.md)
+1. [Ranking](Ranking.md)
 
 ## Scope of the Project
 
