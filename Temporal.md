@@ -10,3 +10,7 @@ The most challenging part of figuring out the cycle is to prevent duplicate keys
 ## Rubrics
 
 Coming soon...
+
+### Pentecost
+
+There can be a maximum of 28 Sundays after Pentecost.

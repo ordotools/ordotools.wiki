@@ -2,6 +2,10 @@ This numbering system is essential to the proper working of the ranking system.
 
 # Occurance
 
+Each feast has a number associated with it, accessed via `Feast.rank_n`, and
+this number allows us to match two feasts together and rank them according to a
+few rules contained in `tools.temporal.rank()`.
+
 1. Sunday of 1st class
 2. Primary Feasts D1 throughout the Church Universal
 3. The Circumcision of Our Lord -- Ash Wednesday -- All the Ferial Days in Holy Week -- The days within the octaves of Easter and Pentecost -- The Vigils of Christmas and Pentecost,
@@ -28,9 +32,13 @@ This numbering system is essential to the proper working of the ranking system.
 
 # Rules for transfer (nobility rules)
 
-> Each feast has a "nobility" ranking, a tuple of six digits.
+Each feast has a "nobility" ranking, a tuple of six digits. These are used in
+case the preference of one feast over another has to be determined by the
+*nobility* of one feast over another. These are accessed via `Feast.nobility`.
 
-## 0 - Rite
+## Rite
+
+`(x, 0, 0, 0, 0, 0,)`
 
 1. d I cl
 2. d II cl
@@ -40,12 +48,16 @@ This numbering system is essential to the proper working of the ranking system.
 8. s (v)
 9. feria
 
-## 1 - Solemnity
+## Solemnity (according to rest)
+
+`(0, x, 0, 0, 0, 0,)`
 
 1. day of rest with precept
 2. not day of rest
 
-## 2 - Solemnity
+## Solemnity
+
+`(0, 0, x, 0, 0, 0,)`
 
 1. 1st order
 2. 2nd order
@@ -54,7 +66,9 @@ This numbering system is essential to the proper working of the ranking system.
 5. simple
 6. none
 
-## 3 - Person
+## Person
+
+`(0, 0, 0, x, 0, 0,)`
 
 1. God
 2. Blessed Virgin
@@ -70,19 +84,23 @@ This numbering system is essential to the proper working of the ranking system.
 12. Virgins and Widows
 13. False
 
-## 4 - Quality of Primary or Secondary Feasts
+## Quality of Primary or Secondary Feasts
+
+`(0, 0, 0, 0, x, 0,)`
 
 1. Primary feast
 2. Secondary feast
 3. Neither primary nor secondary
 
-## 5 - Quality of the Proper
+## Quality of the Proper
 
-Just put 0 for now.
+`(0, 0, 0, 0, 0, x,)`
 
-### Common rankings:
+Not in use yet -- just put 0 for now.
 
-- Feria     `(9, 2, 6, 13, 3, 0,)`,
-- Confessor `(4, 2, 6,  8, 3, 0,)`,
-- Martyr    `(5, 2, 6,  7, 3, 0,)`
+### A few common rankings:
+
+- Feria `(9, 2, 6, 13, 3, 0,)`
+- Confessor `(4, 2, 6, 8, 3, 0,)`
+- Martyr `(5, 2, 6, 7, 3, 0,)`
 
