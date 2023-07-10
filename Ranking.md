@@ -38,8 +38,9 @@ few rules contained in `tools.temporal.rank()`.
 Each feast can have a "nobility" ranking, a tuple of six digits. These are used
 in case the preference of one feast over another has to be determined by the
 *nobility* of one feast over another. These are accessed via `Feast.nobility`.
-Not every feast needs to have this ranking (and in that case, set ```python "nobility" = (False,)```) and most years will compile successfully without this
-data, but it should be included in case an edge case arises.
+Not every feast needs to have this ranking (and in that case, set `"nobility" = (False,)`) 
+and most years will compile successfully without this data, but it should be
+included in case an edge case arises.
 
 ## Rite
 
