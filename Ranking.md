@@ -102,7 +102,7 @@ included in case an edge case arises.
 
 `(0, 0, 0, 0, 0, x,)`
 
-Not in use yet -- just put 0 for now.
+Not in use yet -- just put `0` for now.
 
 ### A few common rankings:
 
