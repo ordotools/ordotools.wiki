@@ -1,6 +1,7 @@
-# Calendar of the Feasts of the Roman Catholic Church
+# Documentation for ordotools
 
 1. [[Ranking]]
+2. [[Temporal Cycle | Temporal]]
 
 ## Scope of the Project
 
@@ -23,4 +24,4 @@ The cutoff date for feasts is October 9, 1954.
 
 There is a "test and report" website at [ordo.media](https://ordo.media) which
 gives a good demonstration of the current state of the project, and allows the
-view to submit issues with relative ease right from the calendar.
+viewer to submit issues with relative ease right from the calendar.
