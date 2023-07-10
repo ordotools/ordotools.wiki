@@ -1,6 +1,9 @@
 This numbering system is essential to the proper working of the ranking system.
+Each feast must have a Rank, which is an integer 1-23. All feasts ought to have
+a verbose rank (accessed via `Feast.rank_v`), to make them human-readable, and
+some feasts need to have a novility rank, as explained below.
 
-# Occurance
+# Ranks
 
 Each feast has a number associated with it, accessed via `Feast.rank_n`, and
 this number allows us to match two feasts together and rank them according to a
@@ -32,9 +35,11 @@ few rules contained in `tools.temporal.rank()`.
 
 # Rules for transfer (nobility rules)
 
-Each feast has a "nobility" ranking, a tuple of six digits. These are used in
-case the preference of one feast over another has to be determined by the
+Each feast can have a "nobility" ranking, a tuple of six digits. These are used
+in case the preference of one feast over another has to be determined by the
 *nobility* of one feast over another. These are accessed via `Feast.nobility`.
+Not every feast needs to have this ranking (and in that case, set ```python "nobility" = (False,)```) and most years will compile successfully without this
+data, but it should be included in case an edge case arises.
 
 ## Rite
 
