@@ -1,7 +1,7 @@
 This numbering system is essential to the proper working of the ranking system.
 Each feast must have a Rank, which is an integer 1-23. All feasts ought to have
 a verbose rank (accessed via `Feast.rank_v`), to make them human-readable, and
-some feasts need to have a novility rank, as explained below.
+some feasts need to have a nobility rank, as explained below.
 
 # Ranks
 
@@ -9,19 +9,19 @@ Each feast has a number associated with it, accessed via `Feast.rank_n`, and
 this number allows us to match two feasts together and rank them according to a
 few rules contained in `tools.temporal.rank()`.
 
-1. Sunday of 1st class
+1. Sunday of 1st class,
 2. Primary Feasts D1 throughout the Church Universal
 3. The Circumcision of Our Lord -- Ash Wednesday -- All the Ferial Days in Holy Week -- The days within the octaves of Easter and Pentecost -- The Vigils of Christmas and Pentecost,
-4. The Octave Day of an Octave of the Second Rank
+4. The Octave Day of an Octave of the Second Rank,
 5. The Dedication and Titular Feasts of One's Own Church -- The Principal Patron of the Place -- The Titular Feast, and the Feast of the Holy Founder of the Order or Religious Congregation,
 6. Other Feasts, if there be any, which are Primary of Double Rite of the First Class for the Place,
 7. Other Feasts, if there be any, which are Secondary of Double Rite of the First Class for the Place,
-8. Sunday of 2nd class
+8. Sunday of 2nd class,
 9. The Days within the Octaves of the Second Rank,
-10. D2
+10. D2,
 11. DM Feasts of Our Lord,
 12. Minor Sundays, and the Vigil of the Epiphany,
-13. The Octave Day of an Octave of the Third Rank, or of a Common Octave, which is of Major Double Rite
+13. The Octave Day of an Octave of the Third Rank, or of a Common Octave, which is of Major Double Rite,
 14. DM, not of Our Lord,
 15. D,
 16. SD,
@@ -30,8 +30,8 @@ few rules contained in `tools.temporal.rank()`.
 19. The Major Ferial Days and Vigils,
 20. The Octave Day of a Simple Octave, *i.e,* of a Feast of the Second Class,
 21. The Saturday Office of the Blessed Virgin Mary,
-22. Feasts of Simple Rite.
-23. De ea
+22. Feasts of Simple Rite,
+23. De ea.
 
 # Rules for transfer (nobility rules)
 
