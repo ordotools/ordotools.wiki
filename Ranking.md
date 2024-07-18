@@ -25,7 +25,7 @@ few rules contained in `tools.temporal.rank()`.
 14. DM, not of Our Lord,
 15. D,
 16. SD,
-17. The Days within the Octaves of Christmas and the Ascension,
+17. The Days within the Octaves of Christmas and the Ascension, (3rd order),
 18. The days within Common Octaves,
 19. The Major Ferial Days and Vigils,
 20. The Octave Day of a Simple Octave, *i.e,* of a Feast of the Second Class,
